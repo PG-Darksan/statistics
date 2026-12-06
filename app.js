@@ -347,8 +347,8 @@
         countsVal.textContent = `${tp10k} / ${fp10k}人`;
         explainEl.textContent =
           posterior < 0.5
-            ? `1万人中、真の陽性は約${tp10k}人ですが、健康なのに誤って陽性になる偽陽性が約${fp10k}人出るため、陽性でも本当に病気である確率は ${(posterior * 100).toFixed(1)}% にとどまります。`
-            : `有病率や特異度が十分に高いため、陽性時の真の罹患率は ${(posterior * 100).toFixed(1)}%（真陽性${tp10k}人 vs 偽陽性${fp10k}人）と高くなります。`;
+            ? `1万人中、真の陽性は約${tp10k}人。健康なのに陽性になる偽陽性が約${fp10k}人出るため、陽性でも本当に病気の確率は ${(posterior * 100).toFixed(1)}% にとどまる`
+            : `有病率や特異度が高いため、陽性時の真の罹患率は ${(posterior * 100).toFixed(1)}%（真陽性${tp10k}人 vs 偽陽性${fp10k}人）と高い`;
       }
       [prevEl, sensEl, specEl].forEach((el) => el.addEventListener("input", calcBayes));
       calcBayes();
@@ -554,7 +554,7 @@
         scR.textContent = "—";
         scR2.textContent = "—";
         scSlope.textContent = "—";
-        scEq.textContent = "点を2つ以上配置すると回帰直線を計算します";
+        scEq.textContent = "点を2つ以上置くと回帰直線を計算";
         return;
       }
       scR.textContent = (reg.r >= 0 ? "+" : "") + reg.r.toFixed(3);
@@ -564,11 +564,11 @@
       scEq.textContent = `ŷ = ${reg.slope.toFixed(2)}x ${sign} ${Math.abs(reg.intercept).toFixed(2)}`;
       const absR = Math.abs(reg.r);
       if (absR >= 0.7) {
-        scComment.textContent = "強い直線相関が観測されています。残差（黄色い破線）が小さく、直線による予測精度が高い状態です。";
+        scComment.textContent = "強い直線相関。残差（黄色い破線）が小さく、直線で高精度に予測できる";
       } else if (absR >= 0.4) {
-        scComment.textContent = "中程度の直線相関があります。他の要因によるばらつきも混在しています。";
+        scComment.textContent = "中程度の直線相関。他の要因によるばらつきも混在";
       } else {
-        scComment.textContent = "直線相関は弱い（または無相関）状態です。U字型などの非線形パターンが隠れていないか散布図の形を確認しましょう。";
+        scComment.textContent = "直線相関は弱い（または無相関）。U字型などの非線形パターンが隠れていないか散布図の形を確認";
       }
     }
 
@@ -623,7 +623,7 @@
       const res = CHARTS.computeAbTest(nA, cA, nB, cB);
       if (!res) {
         abOutVerdict.textContent = "入力エラー";
-        abOutDetail.textContent = "成果数は訪問者数以下の0以上の整数を入力してください。";
+        abOutDetail.textContent = "成果数は 0 以上で訪問者数以下の整数を入力";
         return;
       }
       abOutCvr.textContent = `${(res.pA * 100).toFixed(2)}% → ${(res.pB * 100).toFixed(2)}%`;
@@ -633,8 +633,8 @@
       abOutVerdict.className = "stat-tile-value " + (res.significant ? "is-success" : "is-warm");
       abOutDetail.textContent = `z統計量 = ${res.z.toFixed(2)}、差（B − A）= ${(res.diff * 100).toFixed(2)}pt、差の95%信頼区間 = [${(res.ciLow * 100).toFixed(2)}pt, ${(res.ciHigh * 100).toFixed(2)}pt]。${
         res.significant
-          ? "95%信頼区間が 0 を跨いでおらず、偶然では説明しにくい差が確認されました。"
-          : "95%信頼区間が 0 を含んでおり、現時点のデータだけでは偶然の誤差を否定できません。"
+          ? "95%信頼区間が 0 を跨いでおらず、偶然では説明しにくい差"
+          : "95%信頼区間が 0 を含み、このデータだけでは偶然の誤差を否定できない"
       }`;
       CHARTS.drawAbTestChart(abCanvas, res);
     }
@@ -666,7 +666,7 @@
         qsSd.textContent = "—";
         qsIqr.textContent = "—";
         qsSkew.textContent = "—";
-        qsExtra.textContent = "数値を入力してください（例：10, 20, 35, 42）。";
+        qsExtra.textContent = "数値を入力（例：10, 20, 35, 42）";
         return;
       }
       qsN.textContent = String(st.n);
@@ -732,7 +732,7 @@
     function renderWizardStep(stepKey) {
       if (DATA.METHOD_WIZARD.results[stepKey]) {
         const r = DATA.METHOD_WIZARD.results[stepKey];
-        qEl.textContent = "おすすめの統計手法はこちらです：";
+        qEl.textContent = "おすすめの統計手法：";
         optsEl.innerHTML = "";
         resEl.hidden = false;
         resEl.innerHTML = `
@@ -809,7 +809,7 @@
             <span class="tag tag-teal">${escapeHtml(rank)}</span>
             <h3 style="font-size: 1.55rem; margin: 12px 0 8px;">スコア：${score} / ${pool.length} 問正解（${pct}%）</h3>
             <p style="color: var(--text-secondary); margin-bottom: 18px;">
-              間違えたテーマの章や動く実験室を触り直すと、知識がぐっと定着します。
+              間違えたテーマの章や動く実験室をやり直すと定着する。
             </p>
             <button type="button" class="btn btn-primary" id="quiz-retry-btn">もう一度挑戦する</button>
           </div>`;

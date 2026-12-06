@@ -862,7 +862,7 @@ window.STATS_ATLAS_CHARTS = (function () {
       ctx.fillStyle = p.muted;
       ctx.font = '600 13px "Noto Sans JP", sans-serif';
       ctx.textAlign = "center";
-      ctx.fillText("上の「抽出」ボタンを押してシミュレーションを開始してください", w / 2, h / 2);
+      ctx.fillText("上の「抽出」ボタンでシミュレーション開始", w / 2, h / 2);
     }
 
     // X Axis

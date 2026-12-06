@@ -6,12 +6,12 @@
   <title>統計学アトラス — 見て・動かして・本質がわかる統計学入門ガイド</title>
   <meta
     name="description"
-    content="記述統計・確率分布・信頼区間・仮説検定・p値・相関と回帰分析・統計の落とし穴まで、動くシミュレーターと図解・クイズ・用語辞書で直感的に学べる統計学の総合Webガイド。"
+    content="記述統計・確率分布・信頼区間・仮説検定・p値・相関と回帰・統計の落とし穴を、シミュレーター・図解・クイズ・用語辞書で学べる統計学ガイド"
   />
   <meta property="og:title" content="統計学アトラス — 見て・動かして・本質がわかる統計学入門ガイド" />
   <meta
     property="og:description"
-    content="グラフを動かしながら統計学の本質を体感できる総合ガイド。中心極限定理・回帰分析・A/Bテスト検定・即席データ分析・4択クイズ16問・用語辞書32語を搭載。"
+    content="グラフを動かして学ぶ統計学ガイド。中心極限定理・回帰分析・A/Bテスト検定・即席データ分析・4択クイズ16問・用語辞書32語"
   />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -117,7 +117,7 @@
             <p class="hero-kicker">INTERACTIVE GUIDE TO STATISTICS</p>
             <h1 class="hero-title">データから真実を見抜く、<br />統計学の地図。</h1>
             <p class="hero-lead">
-              平均値や標準偏差といった基本から、6大確率分布、ベイズの定理、95%信頼区間、p値、相関と回帰分析まで。数式の丸暗記ではなく、<strong>グラフを自分で動かしながら「なぜそうなるのか」を直感で理解する</strong>統計学の総合ガイドです。
+              平均値や標準偏差といった基本から、6大確率分布、ベイズの定理、95%信頼区間、p値、相関と回帰分析まで。数式を丸暗記せず、<strong>グラフを動かして「なぜそうなるのか」を直感で理解する</strong>
             </p>
             <div class="hero-cta-row">
               <a class="btn btn-primary" href="#overview">第1章から体系的に学ぶ</a>
@@ -215,7 +215,7 @@
           <p class="chapter-eyebrow">CHAPTER 01 · BIG PICTURE</p>
           <h2 class="chapter-title">統計学の全体像：「まとめる」と「推し量る」</h2>
           <p class="chapter-intro">
-            統計学は、不確実な世界をデータで読み解くための科学です。巨大な分野に見えますが、実は<strong>「記述統計」</strong>と<strong>「推測統計」</strong>の2つの柱に分けると一気に視界が晴れます。
+            統計学は、不確実な世界をデータで読み解く科学。<strong>「記述統計」</strong>と<strong>「推測統計」</strong>の2本柱で整理できる
           </p>
         </div>
 
@@ -225,10 +225,10 @@
               <span class="tag tag-teal">1つ目の柱</span>
               <h3 class="panel-title" style="margin-top: 10px;">記述統計（Descriptive）</h3>
               <p class="panel-sub">
-                手元にあるデータを、ひと目で特徴がわかるように<strong>要約・可視化</strong>するアプローチです。
+                手元のデータの特徴を<strong>要約・可視化</strong>する手法
               </p>
               <p style="font-size: 0.9rem; color: var(--text-secondary);">
-                クラス40人のテスト結果から「平均点・中央値・標準偏差・ヒストグラム」を作るのが典型例。まだ手元の40人について語っている段階です。
+                クラス40人のテスト結果から「平均点・中央値・標準偏差・ヒストグラム」を作るのが典型例。語るのは手元の40人まで
               </p>
               <div class="tag-row">
                 <span class="tag">平均・中央値</span>
@@ -241,10 +241,10 @@
               <span class="tag tag-warm">2つ目の柱</span>
               <h3 class="panel-title" style="margin-top: 10px;">推測統計（Inferential）</h3>
               <p class="panel-sub">
-                全体の一部（標本）だけを調べ、確率論を使って<strong>全体（母集団）の真実を推定・検定</strong>します。
+                一部（標本）だけを調べ、確率論で<strong>全体（母集団）の性質を推定・検定</strong>する
               </p>
               <p style="font-size: 0.9rem; color: var(--text-secondary);">
-                全国の有権者全員に聞かなくても、無作為に選んだ1,000人の調査から内閣支持率を「±3%の誤差で推定する」のが推測統計の力です。
+                全国の有権者全員に聞かなくても、無作為に選んだ1,000人の調査から内閣支持率を「±3%の誤差で推定する」のが推測統計
               </p>
               <div class="tag-row">
                 <span class="tag">95%信頼区間</span>
@@ -289,7 +289,7 @@
               </defs>
             </svg>
             <p style="font-size: 0.84rem; color: var(--text-muted); margin-top: 10px;">
-              ※偏った抽出（例：SNSのアンケートだけで世論を語る）をすると、どんな高度な数式を使っても母集団を正しく推測できません。
+              ※偏った抽出（例：SNSのアンケートだけで世論を語る）では、どんな数式を使っても母集団を正しく推測できない
             </p>
           </div>
         </div>
@@ -298,7 +298,7 @@
         <div class="panel">
           <h3 class="panel-title">最初に押さえるべき「データの4つの尺度（スティーヴンズの分類）」</h3>
           <p class="panel-sub">
-            データには種類があり、尺度によって「平均を計算してよいか」「2倍と言ってよいか」が決まります。
+            尺度によって「平均を計算してよいか」「2倍と言ってよいか」が決まる
           </p>
           <div class="table-wrap">
             <table class="data-table">
@@ -364,7 +364,7 @@
           <p class="chapter-eyebrow">CHAPTER 02 · DESCRIPTIVE STATISTICS</p>
           <h2 class="chapter-title">記述統計：データの「中心」と「散らばり」を読む</h2>
           <p class="chapter-intro">
-            データの全体像をつかむには、まず<strong>「真ん中はどこか（代表値）」</strong>と<strong>「どれくらいバラついているか（散布度）」</strong>の2つを必ずセットで確認します。
+            データの全体像は、<strong>「真ん中はどこか（代表値）」</strong>と<strong>「どれくらいバラついているか（散布度）」</strong>をセットで確認する
           </p>
         </div>
 
@@ -374,7 +374,7 @@
             <div>
               <h3 class="panel-title">体験：なぜ年収の話で「平均値」は実態とズレるのか？</h3>
               <p class="panel-sub">
-                年収 320万〜560万円の社員9人がいる部屋に、10人目として「ある人物」が入ってきました。スライダーで10人目の年収を上げてみて、<strong>平均値</strong>と<strong>中央値</strong>の動きを比べてみましょう。
+                年収 320万〜560万円の社員9人の部屋に10人目が入る。スライダーで10人目の年収を上げ、<strong>平均値</strong>と<strong>中央値</strong>の動きを比べる
               </p>
               <div class="control-group" style="margin-bottom: 14px;">
                 <label class="control-label" for="outlier-income-slider">
@@ -398,7 +398,7 @@
                 </div>
               </div>
               <p style="font-size: 0.85rem; color: var(--text-secondary);">
-                たった1人の超高額所得者（外れ値）が入るだけで平均値は激しく引き上げられますが、全員の真ん中に位置する<strong>中央値はほとんど揺るぎません</strong>。年収・貯蓄額・Web滞在時間のように右裾が長いデータでは中央値が実態を表します。
+                超高額所得者（外れ値）が1人入るだけで平均値は大きく上がるが、<strong>中央値はほとんど動かない</strong>。年収・貯蓄額・Web滞在時間のように右裾が長いデータでは中央値が実態を表す
               </p>
             </div>
             <div>
@@ -419,16 +419,16 @@
           <article class="panel">
             <h3 class="panel-title">分散と標準偏差：「ばらつき」を数値化する</h3>
             <p style="font-size: 0.92rem; color: var(--text-secondary);">
-              平均点が同じ60点の2クラスでも、「全員が58〜62点」と「20点と100点ばかり」では全く別物です。各データと平均の差（偏差）を2乗して平均したものが<strong>分散</strong>、その平方根をとって元の単位に戻したものが<strong>標準偏差</strong>です。
+              平均点が同じ60点の2クラスでも、「全員が58〜62点」と「20点と100点ばかり」では別物。各データと平均の差（偏差）を2乗して平均したものが<strong>分散</strong>、その平方根で元の単位に戻したものが<strong>標準偏差</strong>
             </p>
             <div class="formula-box">
               不偏分散 s² = (1 / (n - 1)) · Σ (xᵢ - x̄)²<br />
               標準偏差 s = √s²
-              <span class="formula-note">※なぜ2乗する？ 偏差をそのまま足すとプラスとマイナスが打ち消し合って必ず0になるため。</span>
+              <span class="formula-note">※なぜ2乗する？ 偏差をそのまま足すと正負が打ち消し合って必ず0になるため</span>
             </div>
             <div class="callout callout-teal">
               <strong>なぜ n ではなく n−1 で割るのか？</strong><br />
-              標本平均 x̄ はその標本の中心にピッタリ寄っているため、真の母平均 μ からのズレより必ず少し小さくなります。分母を <code>n - 1</code>（自由度）にして少し割り増すことで、母分散 σ² を偏りなく推定できるようになります。
+              標本平均 x̄ は標本の中心に寄っているため、真の母平均 μ からのズレより必ず少し小さくなる。分母を <code>n - 1</code>（自由度）にして割り増すと、母分散 σ² を偏りなく推定できる
             </div>
           </article>
 
@@ -500,7 +500,7 @@
           <p class="chapter-eyebrow">CHAPTER 03 · PROBABILITY &amp; DISTRIBUTIONS</p>
           <h2 class="chapter-title">確率と6大確率分布・ベイズの定理</h2>
           <p class="chapter-intro">
-            世の中の偶然のパターンは、実は数種類の「型（確率分布）」に分類できます。タブを切り替えてスライダーを動かし、各分布の形と役割を視覚的に覚えましょう。
+            偶然のパターンは数種類の「型（確率分布）」に分類できる。タブとスライダーで各分布の形と役割を確認
           </p>
         </div>
 
@@ -545,7 +545,7 @@
             <div style="margin-bottom: 18px;">
               <span class="tag tag-teal">1. 大数の法則（Law of Large Numbers）</span>
               <p style="margin-top: 8px; font-size: 0.92rem; color: var(--text-secondary);">
-                サイコロを10回振っただけだと平均は3.5から大きくブレますが、1,000回・10万回と試行回数を増やすほど、<strong>標本平均は真の期待値 μ に限りなく近づきます</strong>。保険会社やカジノの収益設計が成り立つ根幹です。
+                サイコロを10回振っただけだと平均は3.5から大きくブレるが、1,000回・10万回と増やすほど<strong>標本平均は真の期待値 μ に近づく</strong>。保険会社やカジノの収益設計の根幹
               </p>
             </div>
             <div>
@@ -562,7 +562,7 @@
           <article class="panel">
             <h3 class="panel-title">体験：ベイズの定理と「検査陽性のパラドックス」</h3>
             <p class="panel-sub">
-              「精度99%の検査で陽性が出た！99%病気だ…」は本当でしょうか？事前確率（有病率）を動かして、真の事後確率を確かめてみましょう。
+              「精度99%の検査で陽性が出た。99%病気だ」は本当か？事前確率（有病率）を動かして真の事後確率を確かめる
             </p>
             <div style="display: grid; gap: 12px; margin-bottom: 14px;">
               <div class="control-group">
@@ -598,7 +598,7 @@
               </div>
             </div>
             <p style="font-size: 0.82rem; color: var(--text-muted);" id="bayes-explain">
-              珍しい病気ほど「健康な人の母数」が圧倒的に大きいため、わずかな偽陽性率でも偽陽性の人数が真陽性を上回ります。
+              珍しい病気ほど健康な人の母数が圧倒的に大きいため、わずかな偽陽性率でも偽陽性の人数が真陽性を上回る
             </p>
           </article>
         </div>
@@ -612,7 +612,7 @@
           <p class="chapter-eyebrow">CHAPTER 04 · INFERENCE &amp; HYPOTHESIS TESTING</p>
           <h2 class="chapter-title">推測統計：95%信頼区間と仮説検定・p値の正体</h2>
           <p class="chapter-intro">
-            統計学で最も誤解されやすいのが「95%信頼区間」と「p値」です。シミュレーションと裁判の例えで、一発で腹落ちさせましょう。
+            最も誤解されやすい「95%信頼区間」と「p値」を、シミュレーションと裁判の例えで解説
           </p>
         </div>
 
@@ -622,7 +622,7 @@
             <div>
               <h3 class="panel-title">体験：95%信頼区間を20回つくってみよう</h3>
               <p class="panel-sub">
-                真の母平均が <code>μ = 50</code> の母集団から、標本（サイズ n=25）を20回サンプリングして毎回95%信頼区間を描きます。<strong style="color: var(--accent-primary);">青い線</strong>は真の母平均を捕まえた区間、<strong style="color: var(--accent-warm);">赤い線</strong>は外した区間です。
+                真の母平均が <code>μ = 50</code> の母集団から標本（サイズ n=25）を20回抽出し、毎回95%信頼区間を描く。<strong style="color: var(--accent-primary);">青い線</strong>は真の母平均を捕まえた区間、<strong style="color: var(--accent-warm);">赤い線</strong>は外した区間
               </p>
               <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
                 <button type="button" class="btn btn-primary btn-sm" id="ci-resample-btn">20回サンプリングし直す</button>
@@ -644,7 +644,7 @@
               </div>
               <div class="callout callout-warm">
                 <strong>よくある誤解に注意：</strong><br />
-                95%信頼区間は「母平均が揺れ動いて95%の確率で区間に入る」のではなく、<strong>「母平均は固定されていて、抽出するたびに区間の方がブレる。そのうち95%の区間が真値を捕まえる」</strong>という意味です。
+                95%信頼区間は「母平均が揺れ動いて95%の確率で区間に入る」のではなく、<strong>「母平均は固定で、抽出のたびに区間の方がブレる。そのうち95%の区間が真値を捕まえる」</strong>という意味
               </div>
             </div>
             <div>
@@ -664,28 +664,28 @@
                 <span class="step-badge">1</span>
                 <div>
                   <h4>帰無仮説 H₀ と対立仮説 H₁ を立てる</h4>
-                  <p>まず「差がない・効果がない（無罪）」という <strong>帰無仮説 H₀</strong> を仮定し、証明したい「差がある（有罪）」を <strong>対立仮説 H₁</strong> に置きます。</p>
+                  <p>まず「差がない・効果がない（無罪）」という <strong>帰無仮説 H₀</strong> を仮定し、証明したい「差がある（有罪）」を <strong>対立仮説 H₁</strong> に置く</p>
                 </div>
               </li>
               <li class="step-item">
                 <span class="step-badge">2</span>
                 <div>
                   <h4>有意水準 α を事前に決める（通常 5% = 0.05）</h4>
-                  <p>「偶然起きる確率が 5% 未満なら、さすがに偶然とは言えない」という判定ラインをデータを見る前に決めます。</p>
+                  <p>「偶然起きる確率が 5% 未満なら偶然とは言えない」という判定ラインを、データを見る前に決める</p>
                 </div>
               </li>
               <li class="step-item">
                 <span class="step-badge">3</span>
                 <div>
                   <h4>検定統計量（t値・z値・χ²値）を計算する</h4>
-                  <p>データから「差の大きさ ÷ ばらつき（標準誤差）」を数値化します。</p>
+                  <p>データから「差の大きさ ÷ ばらつき（標準誤差）」を数値化</p>
                 </div>
               </li>
               <li class="step-item">
                 <span class="step-badge">4</span>
                 <div>
                   <h4>p値（偶然それ以上極端な結果が出る確率）を求める</h4>
-                  <p>H₀ が正しい世界において、今回観測されたデータと同等以上に極端な結果が起きる確率が <strong>p値</strong> です。</p>
+                  <p>H₀ が正しい世界で、観測データと同等以上に極端な結果が起きる確率が <strong>p値</strong></p>
                 </div>
               </li>
               <li class="step-item">
@@ -701,7 +701,7 @@
           <div class="panel">
             <h3 class="panel-title">2種類の判断ミス：第1種・第2種の過誤</h3>
             <p class="panel-sub">
-              標本から判断する以上、ミスを完全に0にはできません。2つのエラーはトレードオフの関係にあります。
+              標本から判断する以上、ミスは0にできない。2つのエラーはトレードオフの関係
             </p>
             <div class="table-wrap" style="margin-bottom: 16px;">
               <table class="error-matrix">
@@ -745,7 +745,7 @@
             </div>
             <div class="callout">
               <strong>p値だけでなく「効果量」と「サンプルサイズ」を見よう</strong><br />
-              検出力（1−β）は 0.8（80%）以上が目安です。サンプルサイズが大きすぎると無意味な微差でも p &lt; 0.001 になり、逆に少なすぎると大きな効果でも見逃します。
+              検出力（1−β）は 0.8（80%）以上が目安。サンプルサイズが大きすぎると無意味な微差でも p &lt; 0.001 になり、少なすぎると大きな効果でも見逃す
             </div>
           </div>
         </div>
@@ -778,7 +778,7 @@
           <p class="chapter-eyebrow">CHAPTER 05 · CORRELATION &amp; REGRESSION</p>
           <h2 class="chapter-title">相関と回帰分析：関係性を見つけ、未来を予測する</h2>
           <p class="chapter-intro">
-            「勉強時間と点数」「広告費と売上」のように、2つ以上のデータの関係性を読み解き、数式で予測するのが相関と回帰分析です。
+            「勉強時間と点数」「広告費と売上」のように、2つ以上のデータの関係を読み解き、数式で予測するのが相関と回帰分析
           </p>
         </div>
 
@@ -786,7 +786,7 @@
         <div class="panel" style="margin-bottom: 24px;">
           <h3 class="panel-title">相関係数 r（−1 〜 +1）の見た目と「非線形の罠」</h3>
           <p class="panel-sub">
-            相関係数 r は <strong>直線的な連動の強さ</strong> だけを測ります。数字だけ見ず、必ず散布図を目視するのがデータ分析の鉄則です。
+            相関係数 r は <strong>直線的な連動の強さ</strong> だけを測る。数字だけ見ず、必ず散布図を目視するのが鉄則
           </p>
           <div class="corr-grid">
             <div class="corr-card">
@@ -858,7 +858,7 @@
           <article class="panel">
             <h3 class="panel-title">相関関係 ≠ 因果関係（擬似相関を見抜く）</h3>
             <p class="panel-sub">
-              「アイスクリームが売れる日ほど、水難事故が増える」という強い正の相関があります。ではアイスを禁止すれば事故は減るでしょうか？
+              「アイスクリームが売れる日ほど水難事故が増える」という強い正の相関がある。アイスを禁止すれば事故は減るか？
             </p>
             <svg class="svg-diagram" viewBox="0 0 400 175" role="img" aria-label="交絡因子である気温がアイスクリーム売上と水難事故の両方を増やす因果図">
               <!-- Top Node: Confounder -->
@@ -891,7 +891,7 @@
               </defs>
             </svg>
             <p style="font-size: 0.86rem; color: var(--text-secondary); margin-top: 12px;">
-              因果関係を確かめるには、<strong>ランダム化比較試験（RCT / A/Bテスト）</strong>で交絡因子の影響を均等に分散させるのが最も強力な方法です。
+              因果関係を確かめるには、<strong>ランダム化比較試験（RCT / A/Bテスト）</strong>で交絡因子の影響を均等に分散させるのが最も強力
             </p>
           </article>
 
@@ -899,19 +899,19 @@
           <article class="panel">
             <h3 class="panel-title">回帰分析と最小二乗法（OLS）</h3>
             <p style="font-size: 0.92rem; color: var(--text-secondary);">
-              説明変数 X から目的変数 Y を最もよく予測する直線 <code>ŷ = a + bX</code> を引く手法が<strong>単回帰分析</strong>です。各データ点と直線の縦のズレ（残差）の2乗和が最小になるように傾き b と切片 a を決定します。
+              説明変数 X から目的変数 Y を最もよく予測する直線 <code>ŷ = a + bX</code> を引く手法が<strong>単回帰分析</strong>。各データ点と直線の縦のズレ（残差）の2乗和が最小になるよう傾き b と切片 a を決める
             </p>
             <div class="formula-box">
               単回帰式：ŷ = a + bX<br />
               決定係数：R² = 1 − (残差平方和 / 全平方和)
-              <span class="formula-note">R² は 0〜1 をとり、「データのばらつきの何%を直線で説明できたか」を表します。</span>
+              <span class="formula-note">R² は 0〜1 をとり、「データのばらつきの何%を直線で説明できたか」を表す</span>
             </div>
             <p style="font-size: 0.88rem; color: var(--text-secondary);">
-              説明変数を複数に拡張したものが<strong>重回帰分析</strong>（例：広さ＋駅徒歩＋築年数→家賃予測）、目的変数が「購入する/しない」のような2値なら<strong>ロジスティック回帰</strong>を使います。
+              説明変数を複数にしたものが<strong>重回帰分析</strong>（例：広さ＋駅徒歩＋築年数→家賃予測）。目的変数が「購入する/しない」のような2値なら<strong>ロジスティック回帰</strong>を使う
             </p>
             <div class="callout callout-teal" style="padding: 12px 14px; font-size: 0.85rem;">
               <strong>重回帰の注意点「多重共線性」：</strong><br />
-              説明変数同士がほぼ同じ情報（例：身長と体重、最高気温と平均気温）だと係数が不安定になります。VIF値でチェックしましょう。
+              説明変数同士がほぼ同じ情報（例：身長と体重、最高気温と平均気温）だと係数が不安定になる。VIF値で確認
             </div>
           </article>
         </div>
@@ -925,7 +925,7 @@
           <p class="chapter-eyebrow">CHAPTER 06 · INTERACTIVE STATISTICS LAB</p>
           <h2 class="chapter-title">動く統計学実験室（4つの体験ツール）</h2>
           <p class="chapter-intro">
-            読むだけでなく、実際に手を動かして統計の法則を体感しましょう。中心極限定理・回帰直線・A/Bテスト検定・即席データ計算機の4ツールを搭載しています。
+            手を動かして統計の法則を体感する4ツール：中心極限定理・回帰直線・A/Bテスト検定・即席データ計算機
           </p>
         </div>
 
@@ -940,7 +940,7 @@
           <!-- Lab 1: CLT Simulator -->
           <div class="lab-view" id="lab-view-clt">
             <p class="panel-sub">
-              歪んだ分布やサイコロから <strong>n個</strong> を無作為抽出して「平均」を記録します。n を増やして大量に抽出すると、どんな母集団でも標本平均が正規分布（赤い曲線）にピタリと重なる奇跡を確認できます。
+              歪んだ分布やサイコロから <strong>n個</strong> を無作為抽出して「平均」を記録する。n を増やして大量に抽出すると、どんな母集団でも標本平均が正規分布（赤い曲線）に重なる
             </p>
             <div class="lab-toolbar">
               <label for="clt-pop-select" style="font-size:0.84rem;font-weight:600;">母集団の形：</label>
@@ -987,7 +987,7 @@
           <!-- Lab 2: Interactive Scatter & OLS Regression -->
           <div class="lab-view" id="lab-view-scatter" hidden>
             <p class="panel-sub">
-              下のグラフエリアを<strong>クリックして点を自由に追加</strong>してみてください。たった1つの外れ値を隅に追加すると、相関係数 r や回帰直線がどれだけ引っ張られるかも体感できます。
+              下のグラフを<strong>クリックして点を追加</strong>する。外れ値を隅に1つ足すと、相関係数 r や回帰直線がどれだけ引っ張られるか分かる
             </p>
             <div class="lab-toolbar">
               <button type="button" class="btn btn-secondary btn-sm" data-scatter-preset="pos">正の相関プリセット</button>
@@ -1026,7 +1026,7 @@
                 </div>
                 <div class="formula-box" id="sc-out-eq">ŷ = —</div>
                 <p style="font-size: 0.85rem; color: var(--text-secondary);" id="sc-out-comment">
-                  グラフ上をクリックするとデータ点が追加され、最小二乗法（OLS）による回帰直線が即座に再計算されます。黄色い十字は重心（x̄, ȳ）です。
+                  グラフをクリックするとデータ点が追加され、最小二乗法（OLS）の回帰直線を即座に再計算する。黄色い十字は重心（x̄, ȳ）
                 </p>
               </div>
             </div>
@@ -1035,7 +1035,7 @@
           <!-- Lab 3: A/B Test Significance Calculator -->
           <div class="lab-view" id="lab-view-abtest" hidden>
             <p class="panel-sub">
-              Webデザインやマーケティング施策のA/Bテスト結果を入力すると、2群比率のz検定（両側検定・有意水準5%）で<strong>統計的有意差の有無</strong>と95%信頼区間を即座に判定します。
+              A/Bテスト結果を入力すると、2群比率のz検定（両側検定・有意水準5%）で<strong>有意差の有無</strong>と95%信頼区間を即座に判定
             </p>
             <div class="grid-2" style="margin-bottom: 16px;">
               <div class="panel panel-tight" style="background: var(--bg-elevated);">
@@ -1094,7 +1094,7 @@
           <!-- Lab 4: Quick Descriptive Data Analyzer -->
           <div class="lab-view" id="lab-view-calc" hidden>
             <p class="panel-sub">
-              手元の数値をカンマ・スペース・改行区切りで貼り付けると、主要な記述統計量とヒストグラム＋箱ひげ図を一瞬で算出・可視化します。
+              数値をカンマ・スペース・改行区切りで貼り付けると、主要な記述統計量とヒストグラム＋箱ひげ図を即座に算出・表示
             </p>
             <div class="lab-toolbar">
               <button type="button" class="btn btn-secondary btn-sm" data-sample-key="exam">サンプル：テスト得点</button>
@@ -1135,7 +1135,7 @@
           <p class="chapter-eyebrow">CHAPTER 07 · DECISION GUIDE &amp; PITFALLS</p>
           <h2 class="chapter-title">どの手法を使う？診断ウィザード ＆ 統計の6つの落とし穴</h2>
           <p class="chapter-intro">
-            実務で迷いやすい「手法の選び方」を2問の対話で案内し、ニュースや広告の数字に騙されないための6つのチェックポイントを押さえます。
+            「手法の選び方」を2問の対話で案内。ニュースや広告の数字に騙されないための6つのチェックポイントも紹介
           </p>
         </div>
 
@@ -1163,7 +1163,7 @@
           <p class="chapter-eyebrow">CHAPTER 08 · PRACTICE &amp; GLOSSARY</p>
           <h2 class="chapter-title">理解度チェック4択クイズ ＆ 統計用語ミニ辞書</h2>
           <p class="chapter-intro">
-            ここまでの理解を全16問の4択クイズで試してみましょう。わからない言葉は下の用語辞書からいつでも検索できます。
+            理解度を全16問の4択クイズで確認。分からない言葉は下の用語辞書で検索できる
           </p>
         </div>
 
@@ -1237,7 +1237,7 @@
             </span>
           </a>
           <p class="footer-brand-desc">
-            統計学の基礎から実務の意思決定までを、直感的な図解とインタラクティブな実験でわかりやすくまとめた無料学習Webサイトです。
+            統計学の基礎から実務の意思決定までを、図解とインタラクティブな実験でまとめた無料の学習サイト
           </p>
         </div>
 
