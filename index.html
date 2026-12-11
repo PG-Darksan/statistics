@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>統計学アトラス — 検定・信頼区間・回帰を動く図で学ぶ入門</title>
-  <meta name="description" content="記述統計、6つの確率分布、ベイズの定理、信頼区間、仮説検定とp値、相関と回帰、統計の落とし穴を図解とシミュレーターで学ぶ入門。中心極限定理・A/Bテスト判定・即席データ計算機、16問のクイズ、32語の用語辞書を収録">
+  <title>統計学アトラス — 30本の解説動画と動く図で学ぶ統計学入門</title>
+  <meta name="description" content="全30本の解説動画とインタラクティブ図解・シミュレーターで学ぶ統計学の総合入門。記述統計、6大確率分布、ベイズの定理、信頼区間、仮説検定とp値、相関と回帰、統計の落とし穴、16問クイズ、32語辞書を収録">
   <link rel="canonical" href="https://pg-darksan.github.io/statistics/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="統計学アトラス — 検定・信頼区間・回帰を動く図で学ぶ入門">
-  <meta property="og:description" content="記述統計、6つの確率分布、ベイズの定理、信頼区間、仮説検定とp値、相関と回帰、統計の落とし穴を図解とシミュレーターで学ぶ入門。中心極限定理・A/Bテスト判定・即席データ計算機、16問のクイズ、32語の用語辞書を収録">
+  <meta property="og:title" content="統計学アトラス — 30本の解説動画と動く図で学ぶ統計学入門">
+  <meta property="og:description" content="全30本の解説動画とインタラクティブ図解・シミュレーターで学ぶ統計学の総合入門。記述統計、6大確率分布、ベイズの定理、信頼区間、仮説検定とp値、相関と回帰、統計の落とし穴、16問クイズ、32語辞書を収録">
   <meta property="og:url" content="https://pg-darksan.github.io/statistics/">
   <meta property="og:site_name" content="統計学アトラス">
   <meta property="og:locale" content="ja_JP">
@@ -23,7 +23,7 @@
     "name": "統計学アトラス",
     "alternateName": "Statistics Atlas",
     "url": "https://pg-darksan.github.io/statistics/",
-    "description": "記述統計から確率分布、信頼区間、仮説検定、回帰分析までを図解とシミュレーターで学ぶ統計学の入門サイト",
+    "description": "全30本の解説動画と図解・シミュレーターで記述統計から確率分布、信頼区間、仮説検定、回帰分析まで学ぶ統計学の入門サイト",
     "inLanguage": "ja"
   }
   </script>
@@ -53,12 +53,13 @@
       <nav class="main-nav" aria-label="メインナビゲーション">
         <a class="nav-link" href="#overview">全体像</a>
         <a class="nav-link" href="#descriptive">記述統計</a>
-        <a class="nav-link" href="#probability">確率と分布</a>
+        <a class="nav-link" href="#probability">確率・分布</a>
         <a class="nav-link" href="#inference">推測・検定</a>
-        <a class="nav-link" href="#correlation">相関と回帰</a>
-        <a class="nav-link" href="#lab">動く実験室</a>
+        <a class="nav-link" href="#correlation">相関・回帰</a>
+        <a class="nav-link" href="#lab">実験室</a>
         <a class="nav-link" href="#guide">手法と罠</a>
         <a class="nav-link" href="#quiz-glossary">クイズ・辞書</a>
+        <a class="nav-link" href="#video-library">動画</a>
       </nav>
 
       <div class="header-actions">
@@ -118,6 +119,7 @@
       <a class="nav-link" href="#lab">6. 動く実験室</a>
       <a class="nav-link" href="#guide">7. 手法診断と罠</a>
       <a class="nav-link" href="#quiz-glossary">8. クイズ・辞書</a>
+      <a class="nav-link" href="#video-library">解説動画ライブラリ (30本)</a>
     </nav>
   </div>
 
@@ -130,13 +132,18 @@
             <p class="hero-kicker">INTERACTIVE GUIDE TO STATISTICS</p>
             <h1 class="hero-title">データから真実を見抜く、<br />統計学の地図。</h1>
             <p class="hero-lead">
-              平均値や標準偏差といった基本から、6大確率分布、ベイズの定理、95%信頼区間、p値、相関と回帰分析まで。数式を丸暗記せず、<strong>グラフを動かして「なぜそうなるのか」を直感で理解する</strong>
+              平均値や標準偏差といった基本から、6大確率分布、ベイズの定理、95%信頼区間、p値、相関と回帰分析まで。数式を丸暗記せず、<strong>30本の解説動画と動くグラフで「なぜそうなるのか」を直感で理解する</strong>
             </p>
             <div class="hero-cta-row">
               <a class="btn btn-primary" href="#overview">第1章から体系的に学ぶ</a>
+              <button type="button" class="btn btn-warm" id="hero-open-theater-btn">▶ 解説動画30本を見る</button>
               <a class="btn btn-secondary" href="#lab">動く実験室で試す</a>
             </div>
             <div class="hero-metrics">
+              <div class="hero-metric">
+                <span class="hero-metric-num">30 Videos</span>
+                <span class="hero-metric-label">全章テーマ別解説動画</span>
+              </div>
               <div class="hero-metric">
                 <span class="hero-metric-num">8 Chapters</span>
                 <span class="hero-metric-label">基礎〜実務まで網羅</span>
@@ -217,6 +224,22 @@
             <span class="roadmap-name">実験室と実力テスト</span>
             <span class="roadmap-desc">CLT・A/Bテスト・クイズ16問</span>
           </a>
+        </div>
+
+        <!-- Hero Intro Explainer Video Strip -->
+        <div class="hero-video-strip" aria-label="導入解説動画">
+          <div class="hero-video-copy">
+            <span class="hero-video-eyebrow">VIDEO 01 / 30 · 導入ダイジェスト</span>
+            <h2>まずは動画で全体像をつかむ（全30本を各章に収録）</h2>
+            <p>
+              各章の重要テーマごとに短いアニメーション解説動画を用意しました。記事内のカードでそのまま再生でき、シアター画面では全30本を連続視聴できます。
+            </p>
+            <div class="hero-video-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="hero-play-all-btn">▶ シアターで連続再生（全30本）</button>
+              <a class="btn btn-secondary btn-sm" href="#video-library">動画一覧へジャンプ ↓</a>
+            </div>
+          </div>
+          <div id="hero-featured-video-slot"></div>
         </div>
       </div>
     </section>
@@ -367,6 +390,9 @@
             </table>
           </div>
         </div>
+
+        <!-- Chapter 1 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="overview" data-video-heading="第1章の解説動画（全体像・無作為抽出・4つの尺度）"></div>
       </div>
     </section>
 
@@ -503,6 +529,9 @@
             </div>
           </article>
         </div>
+
+        <!-- Chapter 2 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="descriptive" data-video-heading="第2章の解説動画（代表値・外れ値・分散・箱ひげ図と偏差値）"></div>
       </div>
     </section>
 
@@ -615,6 +644,9 @@
             </p>
           </article>
         </div>
+
+        <!-- Chapter 3 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="probability" data-video-heading="第3章の解説動画（6大確率分布・2大定理・ベイズの定理）"></div>
       </div>
     </section>
 
@@ -781,6 +813,9 @@
             </table>
           </div>
         </div>
+
+        <!-- Chapter 4 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="inference" data-video-heading="第4章の解説動画（信頼区間・仮説検定・p値・過誤と使い分け）"></div>
       </div>
     </section>
 
@@ -928,6 +963,9 @@
             </div>
           </article>
         </div>
+
+        <!-- Chapter 5 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="correlation" data-video-heading="第5章の解説動画（相関・擬似相関・最小二乗法・回帰）"></div>
       </div>
     </section>
 
@@ -1138,6 +1176,9 @@
             </div>
           </div>
         </div>
+
+        <!-- Chapter 6 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="lab" data-video-heading="第6章の解説動画（A/Bテストとデータ診断の実務）"></div>
       </div>
     </section>
 
@@ -1166,6 +1207,9 @@
         <!-- 6 Statistical Pitfalls -->
         <h3 style="font-size: 1.35rem; margin-bottom: 16px;">数字とグラフに騙されないための「統計の6つの落とし穴」</h3>
         <div class="grid-3" id="pitfalls-grid"></div>
+
+        <!-- Chapter 7 Explainer Videos -->
+        <div class="chapter-videos-slot" data-video-section="guide" data-video-heading="第7章の解説動画（6つの落とし穴を動画で見抜く）"></div>
       </div>
     </section>
 
@@ -1206,6 +1250,36 @@
           </div>
           <div class="glossary-grid" id="glossary-grid"></div>
         </div>
+
+        <!-- Chapter 8 Explainer Video -->
+        <div class="chapter-videos-slot" data-video-section="quiz-glossary" data-video-heading="第8章の解説動画（全章総まとめ）"></div>
+      </div>
+    </section>
+
+    <!-- Full Video Library Hub (All 30 Videos) -->
+    <section class="chapter" id="video-library">
+      <div class="container">
+        <div class="chapter-header">
+          <p class="chapter-eyebrow">VIDEO LIBRARY · ALL 30 EXPLAINERS</p>
+          <h2 class="chapter-title">全30本の統計学アニメーション解説動画ライブラリ</h2>
+          <p class="chapter-intro">
+            各章に埋め込まれた全30本の解説動画を一覧で絞り込み・視聴できます。シアターモードでは全30本を連続再生可能です
+          </p>
+        </div>
+
+        <div class="video-hub-filters" id="video-hub-filters" role="tablist" aria-label="解説動画の章別絞り込み">
+          <button type="button" class="video-filter-btn active" data-vfilter="all">すべて (30)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="overview">第1章：全体像 (3)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="descriptive">第2章：記述統計 (4)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="probability">第3章：確率と分布 (8)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="inference">第4章：推測・検定 (4)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="correlation">第5章：相関と回帰 (4)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="lab">第6章：実験室 (2)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="guide">第7章：6つの罠 (3)</button>
+          <button type="button" class="video-filter-btn" data-vfilter="intro-review">導入・総復習 (2)</button>
+        </div>
+
+        <div class="video-grid" id="video-hub-grid"></div>
       </div>
     </section>
 
@@ -1306,6 +1380,54 @@
         <button type="button" class="icon-btn" id="close-search-btn" style="height:28px;padding:0 8px;font-size:0.74rem;">ESC</button>
       </div>
       <div class="search-results" id="global-search-results"></div>
+    </div>
+  </div>
+
+  <!-- Video Theater Modal (30-Video Playlist Player) -->
+  <div class="theater-backdrop" id="video-theater-backdrop" role="dialog" aria-modal="true" aria-labelledby="theater-title" hidden>
+    <div class="theater-modal">
+      <div class="theater-head">
+        <div class="theater-head-info">
+          <span class="chapter-videos-badge" id="theater-badge">VIDEO 01 / 30</span>
+          <h3 class="theater-title" id="theater-title">統計学の全体マップ</h3>
+        </div>
+        <button type="button" class="icon-btn" id="theater-close-btn" aria-label="シアターを閉じる" style="height:30px;padding:0 10px;font-size:0.78rem;">閉じる (ESC)</button>
+      </div>
+      <div class="theater-body">
+        <div class="theater-main">
+          <div class="theater-player-wrap">
+            <video id="theater-video" controls playsinline preload="metadata"></video>
+          </div>
+          <p class="theater-desc" id="theater-desc"></p>
+          <div class="theater-controls">
+            <div class="theater-nav-group">
+              <button type="button" class="btn btn-secondary btn-sm" id="theater-prev-btn">← 前の動画</button>
+              <button type="button" class="btn btn-primary btn-sm" id="theater-next-btn">次の動画 →</button>
+              <label class="theater-autonext">
+                <input type="checkbox" id="theater-autonext-chk" checked />
+                自動で次の動画を再生
+              </label>
+            </div>
+            <a
+              class="theater-pr-chip"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              <img src="./assets/hisator-logo.png" width="18" height="18" alt="" decoding="async" />
+              <span>HisatorNotebook</span>
+              <span class="sponsor-pr-badge" style="font-size:0.62rem;padding:1px 5px;">PR</span>
+            </a>
+          </div>
+        </div>
+        <aside class="theater-sidebar" aria-label="全30本の解説動画プレイリスト">
+          <div class="theater-sidebar-head">
+            <span>全30本の解説動画</span>
+            <span class="mono" id="theater-progress-label">1 / 30</span>
+          </div>
+          <div class="theater-playlist" id="theater-playlist"></div>
+        </aside>
+      </div>
     </div>
   </div>
 
